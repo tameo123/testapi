@@ -14,7 +14,7 @@ services:
     restart: always
     ports:
       - "8000:80"
-      - "443:443"
+      - "543:443"
     volumes:
       - ./nginx/conf.d:/etc/nginx/conf.d
       - /etc/letsencrypt:/etc/letsencrypt   # nếu dùng certbot
