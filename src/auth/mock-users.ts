@@ -1,0 +1,15 @@
+// src/auth/mock-users.ts
+export const users = [
+  {
+    id: 1,
+    email: 'user1@example.com',
+    password: 'password123',
+    name: 'User One',
+  },
+  {
+    id: 2,
+    email: 'user2@example.com',
+    password: 'password456',
+    name: 'User Two',
+  },
+];

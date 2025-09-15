@@ -1,0 +1,22 @@
+version: "3.9"
+
+services:
+  app:
+    build: .
+    container_name: nest-app
+    restart: always
+    ports:
+      - "3000:3000"
+
+  nginx:
+    image: nginx:stable
+    container_name: my-nginx
+    restart: always
+    ports:
+      - "8000:80"
+      - "443:443"
+    volumes:
+      - ./nginx/conf.d:/etc/nginx/conf.d
+      - /etc/letsencrypt:/etc/letsencrypt   # nếu dùng certbot
+    depends_on:
+      - app
